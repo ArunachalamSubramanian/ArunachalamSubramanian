@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=215&section=header&text=Arunachalam%20Subramanian&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%26%20ML%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20IEI%20Chapter%20President&descSize=16&descAlignY=60" width="100%" alt="Arunachalam Subramanian Banner" />
-
+<img src="./banner.svg" width="100%" alt="Arunachalam Subramanian Banner" />
 <!-- Animated Role Tagline -->
 <a href="https://github.com/ArunachalamSubramanian">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+AI%2C+LLM+%26+Computer+Vision+Applications;Full-Stack+Web+%26+Blockchain+Developer;President+%40+IEI+AI+%26+ML+Student+Chapter+(JCE);Top+30+National+Finalist+%40+Confluence+2.0+Hackathon" alt="Typing SVG" />
